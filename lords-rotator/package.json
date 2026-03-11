@@ -1,0 +1,12 @@
+{
+  "name": "lords-rotator",
+  "version": "1.0.0",
+  "description": "Discord bot to rotate Lords Bot accounts in batches",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}

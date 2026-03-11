@@ -1,0 +1,12 @@
+{
+  "botToken": "YOUR_DISCORD_BOT_TOKEN_HERE",
+  "channelId": "YOUR_CHANNEL_ID_HERE",
+  "batchSize": 10,
+  "runTimeMinMinutes": 15,
+  "runTimeMaxMinutes": 20,
+  "accounts": [
+    "Account1",
+    "Account2",
+    "Account3"
+  ]
+}
